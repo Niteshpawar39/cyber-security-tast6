@@ -1,0 +1,29 @@
+tep 7 – Risk Summary Table
+
+Provide a table summarising all vulnerabilities: their severity, number of instances, priority for remediation.
+
+Step 8 – Remediation & Recommendations
+
+For each vulnerability, provide actionable steps: code/config fixes, patching, removal of obsolescence etc.
+
+Also include strategic recommendations: hardening, monitoring, secure-coding practices, recurring assessments.
+
+Prioritise: what to fix immediately vs medium term.
+
+Step 9 – Business Impact & Prioritisation
+
+Explain how vulnerabilities affect business operations, data confidentiality/integrity/availability. Use this to guide remediation priorities.
+
+Step 10 – Appendices
+
+Include extra material:
+
+Glossary of technical terms
+
+Tools list used for testing
+
+Screenshots, raw logs if needed
+
+Risk rating methodology (how you decided severity)
+
+References (CVE/CWE numbers etc)
